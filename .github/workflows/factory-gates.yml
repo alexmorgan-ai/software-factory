@@ -38,7 +38,7 @@ jobs:
         run: |
           files=$(ls AGENTS.md CLAUDE.md .cursorrules 2>/dev/null || true)
           [ -z "$files" ] && exit 0
-          npx -y github:alexmorgan-ai/agentlint --json $files > lint.json || true
+          npx -y agentfile-lint --json $files > lint.json || true
           node -e '
             const r = require("./lint.json");
             for (const f of [].concat(r.results || r)) {

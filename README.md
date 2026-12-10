@@ -21,7 +21,7 @@ Everyone is saying "software factory" right now. Most of what I see is one agent
 |---|---|---|---|
 | Spec | `specs/NNN-name.md` from [`templates/SPEC.md`](templates/SPEC.md) | spec has acceptance criteria + out-of-scope | the *why* and the criteria |
 | Plan | `specs/NNN-name.plan.md` from [`templates/PLAN.md`](templates/PLAN.md) | plan links the spec, tasks are < 1 day | approve / cut scope |
-| Context | [`templates/AGENTS.md`](templates/AGENTS.md) | `npx github:alexmorgan-ai/agentlint` score ≥ 70 | keeping it short |
+| Context | [`templates/AGENTS.md`](templates/AGENTS.md) | `npx agentfile-lint` score ≥ 70 | keeping it short |
 | Build | branch per task, one agent per worktree | PR links a spec | nothing, ideally |
 | Verify | tests written from the spec *before* code | tests pass, test files unchanged by agent | which tests matter |
 | Review | [`templates/PULL_REQUEST_TEMPLATE.md`](templates/PULL_REQUEST_TEMPLATE.md) with provenance | risk label present; high risk needs human approval | the scary 10% |
