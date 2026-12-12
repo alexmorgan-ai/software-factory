@@ -59,4 +59,4 @@ Not lines of code. Please.
 
 Building this in public. Next: a tiny runner that takes `specs/*.md` and fans tasks out to agents in git worktrees, with a live "factory floor" board. Ideas, disagreements and war stories welcome in [issues](https://github.com/alexmorgan-ai/software-factory/issues).
 
-MIT · by [Alex Morgan](https://alexmorgan-ai.github.io), DevRel @ [AI/TLDR](https://ai-tldr.dev)
+MIT · by [Alex Morgan](https://alexmorgan-ai.github.io), Tel Aviv
